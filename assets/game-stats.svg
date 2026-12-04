@@ -111,9 +111,9 @@
   <text x="330.6666666666667" y="248" fill="#8b93a7" font-size="9.5" letter-spacing="1"
         font-family="ui-monospace, 'SF Mono', Consolas, monospace">CHA</text>
   <rect x="368.6666666666667" y="240" width="94" height="6" rx="3" fill="#171c29" />
-  <rect x="368.6666666666667" y="240" width="24.68686868686869" height="6" rx="3" fill="url(#accent)" opacity="0.9" />
+  <rect x="368.6666666666667" y="240" width="16.141414141414142" height="6" rx="3" fill="url(#accent)" opacity="0.9" />
   <text x="486.6666666666667" y="247" fill="#c7ccda" font-size="10"
-        font-family="ui-monospace, 'SF Mono', Consolas, monospace">26</text>
+        font-family="ui-monospace, 'SF Mono', Consolas, monospace">17</text>
 
   <text x="330.6666666666667" y="268" fill="#5b6276" font-size="9.5"
         font-family="'Segoe UI', system-ui, sans-serif">XP 35 / 50 · next level 12</text>
@@ -130,9 +130,9 @@
     <text x="619.3333333333334" y="122" fill="#4ade80">$ gh stats --user</text>
     <text x="619.3333333333334" y="148" fill="#8b93a7">repos<tspan fill="#eef0f7">      19</tspan></text>
     <text x="619.3333333333334" y="168" fill="#8b93a7">stars<tspan fill="#eef0f7">      0</tspan></text>
-    <text x="619.3333333333334" y="188" fill="#8b93a7">followers<tspan fill="#eef0f7">  2</tspan></text>
+    <text x="619.3333333333334" y="188" fill="#8b93a7">followers<tspan fill="#eef0f7">  1</tspan></text>
     <text x="619.3333333333334" y="208" fill="#8b93a7">languages<tspan fill="#eef0f7">  6</tspan></text>
-    <text x="619.3333333333334" y="232" fill="#8b93a7">last push<tspan fill="#eef0f7">  25 days ago</tspan></text>
+    <text x="619.3333333333334" y="232" fill="#8b93a7">last push<tspan fill="#eef0f7">  26 days ago</tspan></text>
     <text x="619.3333333333334" y="258" fill="#4ade80">&gt; status: online</text>
     <rect x="747.3333333333334" y="248" width="7" height="11" fill="#4ade80">
       <animate attributeName="opacity" values="1;1;0;0" dur="1.4s" repeatCount="indefinite" />
